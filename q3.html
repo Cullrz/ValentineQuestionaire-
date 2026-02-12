@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Referral Form - Step 3</title>
+  <style>
+    body{margin:0;height:100vh;display:flex;align-items:center;justify-content:center;font-family:Arial,sans-serif;color:#fff;text-align:center;overflow:hidden;
+      background:linear-gradient(180deg,#0b2a6f 0%,#2b77d1 50%,#7cc7ff 100%);}
+    .card{position:relative;z-index:2;width:min(560px,92vw);padding:24px;border-radius:18px;background:rgba(255,255,255,0.12);
+      backdrop-filter:blur(8px);box-shadow:0 10px 30px rgba(0,0,0,0.25);}
+    h1{margin:0 0 8px;font-size:26px;} h3{margin:0 0 18px;font-weight:500;opacity:0.95;}
+    .question{font-size:20px;margin:14px 0 16px;}
+    .pic{width:min(340px,85vw);border-radius:16px;margin:10px auto 18px;display:block;box-shadow:0 8px 20px rgba(0,0,0,0.25);}
+    .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;}
+    button{padding:12px 20px;font-size:16px;border:none;border-radius:12px;cursor:pointer;background:#fff;color:#0b2a6f;font-weight:700;}
+    .subbtn{background:rgba(255,255,255,0.18);color:#fff;border:1px solid rgba(255,255,255,0.35);font-weight:600;}
+    .hearts{position:fixed;inset:0;z-index:1;pointer-events:none;overflow:hidden;}
+    .heart{position:absolute;bottom:-60px;width:18px;height:18px;background:rgba(255,255,255,0.95);transform:rotate(45deg);
+      animation:floatUp linear infinite;opacity:0.85;filter:drop-shadow(0 6px 10px rgba(0,0,0,0.15));}
+    .heart:before,.heart:after{content:"";position:absolute;width:18px;height:18px;background:rgba(255,255,255,0.95);border-radius:50%;}
+    .heart:before{left:-9px;top:0;} .heart:after{left:0;top:-9px;}
+    @keyframes floatUp{0%{transform:translateY(0) rotate(45deg);}100%{transform:translateY(-120vh) rotate(45deg);}}
+  </style>
+</head>
+<body>
+  <div class="hearts" aria-hidden="true">
+    <div class="heart" style="left:8%;  animation-duration:12s; animation-delay:0.4s; transform:scale(1.0) rotate(45deg);"></div>
+    <div class="heart" style="left:20%; animation-duration:10s; animation-delay:1.3s; transform:scale(0.8) rotate(45deg);"></div>
+    <div class="heart" style="left:37%; animation-duration:14s; animation-delay:0.9s; transform:scale(1.2) rotate(45deg);"></div>
+    <div class="heart" style="left:52%; animation-duration:11s; animation-delay:2.0s; transform:scale(0.9) rotate(45deg);"></div>
+    <div class="heart" style="left:66%; animation-duration:13s; animation-delay:0.1s; transform:scale(1.1) rotate(45deg);"></div>
+    <div class="heart" style="left:80%; animation-duration:9s;  animation-delay:2.4s; transform:scale(0.75) rotate(45deg);"></div>
+    <div class="heart" style="left:93%; animation-duration:12s; animation-delay:1.8s; transform:scale(1.25) rotate(45deg);"></div>
+  </div>
+
+  <div class="card">
+    <h1>Employment Referral Evaluation</h1>
+    <h3>Evaluator: Leeanna</h3>
+
+    <div class="question">Question 3: Does the candidate treat Leeanna like a queen?</div>
+    <img class="pic" src="p3.jpg" alt="Pic 3">
+
+    <div class="row">
+      <button class="subbtn" onclick="playMusic()">Tap to Start Music 🎵</button>
+      <a href="q4.html"><button>Of course</button></a>
+    </div>
+
+    <audio id="song" loop>
+      <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+      function playMusic(){ document.getElementById("song").play(); }
+    </script>
+  </div>
+</body>
+</html>
